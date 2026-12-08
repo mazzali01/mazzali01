@@ -38,7 +38,7 @@
 <div align="center">
   <br />
   <!-- ESPAÇO PARA ELEMENTO VISUAL SECUNDÁRIO (Ex: GIF minimalista P&B, diagrama wireframe ou arte geométrica - 800x160px) -->
-  <img src="./assets/hand.jpg" alt="Minimalist Schematic" width="85%" />
+  <img src="./assets/hand.jpg" alt="Minimalist Schematic" width="30%" />
   <br /><br />
 </div>
 
