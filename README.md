@@ -14,10 +14,10 @@
   </p>
 
   <p>
-    <a href="https://linkedin.com/in/seu-perfil">
+    <a href="https://linkedin.com/in/luna-mazali">
       <img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:seuemail@exemplo.com">
+    <a href="mailto:mazaliluna@gmail.com">
       <img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=flat-square&logo=gmail&logoColor=black" alt="Email" />
     </a>
     <a href="#-active_deployments">
