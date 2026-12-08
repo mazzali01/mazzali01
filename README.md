@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- ESPAÇO PARA BANNER PRINCIPAL (Recomendado: 1280x320px em P&B / alto contraste) -->
-  <img src="assets/banner-hero.jpg" alt="Machine Age Header" height="50%" />
+  <img src="assets/banner-hero.jpg" alt="Machine Age Header" height="50%" width="100%"/>
 
   <br /><br />
 
