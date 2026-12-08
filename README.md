@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- ESPAÇO PARA BANNER PRINCIPAL (Recomendado: 1280x320px em P&B / alto contraste) -->
-  <img src="assets/banner-hero.jpg" alt="Machine Age Header" height="20%" width="100%"/>
+  <!-- Sem o atributo height, o GitHub reduz a altura proporcionalmente sem achatar -->
+  <img src="assets/banner-hero.jpg" alt="Machine Age Header" width="75%" />
 
   <br /><br />
 
@@ -31,16 +31,20 @@
 
 ### `01 // IDENTITY_LOG`
 
-- **Foco atual:** Transição para **Desenvolvimento Backend / Full-Stack Júnior**.
-- **Experiência em produção:** Estágio em **Dados e IA no Itaú**, atuando com automação, SQL e fluxos de dados em escala, somado à experiência prévia em **desenvolvimento backend** (APIs e integrações).
-- **Em construção:** Automação de garimpo, triagem semântica e adaptação de currículos via LLMs e GitHub Actions.
-
-<div align="center">
-  <br />
-  <!-- ESPAÇO PARA ELEMENTO VISUAL SECUNDÁRIO (Ex: GIF minimalista P&B, diagrama wireframe ou arte geométrica - 800x160px) -->
-  <img src="./assets/hand.jpg" alt="Minimalist Schematic" width="30%" />
-  <br /><br />
-</div>
+<table>
+  <tr>
+    <td width="190" align="center">
+      <img src="./assets/hand.jpg" alt="Minimalist Schematic" width="165" />
+    </td>
+    <td>
+      <ul>
+        <li><strong>Foco atual:</strong> Transição para <strong>Desenvolvimento Backend / Full-Stack Júnior</strong>.</li>
+        <li><strong>Experiência em produção:</strong> Estágio em <strong>Dados e IA no Itaú</strong>, atuando com automação, SQL e fluxos de dados em escala, somado à experiência prévia em <strong>desenvolvimento backend</strong> (APIs e integrações).</li>
+        <li><strong>Em construção:</strong> Automação de garimpo, triagem semântica e adaptação de currículos via LLMs e GitHub Actions.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -85,7 +89,7 @@
 
 <div align="center">
 
-  <!-- ESPAÇO OPCIONAL: Você pode trocar a imagem abaixo por um card estático próprio ou manter o widget monocromático -->
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false" alt="GitHub Telemetry" />
+  <!-- Troque SEU-USUARIO-GITHUB pelo seu usuário exato do GitHub -->
+  <img src="https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false" alt="GitHub Telemetry" />
 
 </div>
