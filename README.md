@@ -32,7 +32,7 @@
 
 <div align="center">
   <img src="./assets/identity.svg" alt="Identity Log" width="100%" />
-</div>
+</div> 
 
 ---
 
