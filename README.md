@@ -37,7 +37,7 @@
 <p align="center">
   <a href="https://github.com/mazzali01" target="_blank" rel="noopener noreferrer"><img src="./assets/project-beetles.svg" alt="Coleoptera Vision & Taxonomy DB" width="48.5%" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/mazzali01" target="_blank" rel="noopener noreferrer"><img src="./assets/project-psy.svg" alt="PsySchedule & Pricing Engine" width="48.5%" /></a>
+  <a href="https://github.com/mazzali01/psy-engine" target="_blank" rel="noopener noreferrer"><img src="./assets/project-psy.svg" alt="PsySchedule & Pricing Engine" width="48.5%" /></a>
 </p>
 
 ---
