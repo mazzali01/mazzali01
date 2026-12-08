@@ -49,66 +49,9 @@
 
 ### `02 // ARSENAL_&_PROTOCOLS`
 
-<table>
-  <tr>
-    <th align="left" colspan="2"><code>luna@arsenal ~ $ cat competencias.cfg</code></th>
-  </tr>
-  <tr>
-    <td><code>. Objetivo</code></td>
-    <td><code>Desenvolvimento Backend / Full-Stack Júnior</code></td>
-  </tr>
-  <tr>
-    <td><code>. Foco.Atual</code></td>
-    <td><code>APIs, Pipelines de Dados e IA Aplicada</code></td>
-  </tr>
-  <tr>
-    <td><code>. Ambiente</code></td>
-    <td><code>Linux, Docker, Git, CI/CD</code></td>
-  </tr>
-  <tr>
-    <th align="left" colspan="2"><code>- Linguagens &amp; Backend</code></th>
-  </tr>
-  <tr>
-    <td><code>. Linguagens</code></td>
-    <td><code>Python, Java, JavaScript, SQL</code></td>
-  </tr>
-  <tr>
-    <td><code>. Frameworks.APIs</code></td>
-    <td><code>FastAPI, APIs REST</code></td>
-  </tr>
-  <tr>
-    <td><code>. Marcação.Config</code></td>
-    <td><code>HTML, CSS, JSON, YAML, Markdown</code></td>
-  </tr>
-  <tr>
-    <th align="left" colspan="2"><code>- Dados &amp; Armazenamento</code></th>
-  </tr>
-  <tr>
-    <td><code>. Bancos.Relacionais</code></td>
-    <td><code>Oracle DB, PostgreSQL, SQLite</code></td>
-  </tr>
-  <tr>
-    <td><code>. Fluxos.Dados</code></td>
-    <td><code>Pipelines ETL, Otimização de Consultas</code></td>
-  </tr>
-  <tr>
-    <th align="left" colspan="2"><code>- Infra &amp; Automação</code></th>
-  </tr>
-  <tr>
-    <td><code>. Nuvem.CI_CD</code></td>
-    <td><code>GitHub Actions, Rotinas Agendadas (Cron)</code></td>
-  </tr>
-  <tr>
-    <td><code>. Contêineres.SO</code></td>
-    <td><code>Docker, Linux (Ubuntu)</code></td>
-  </tr>
-  <tr>
-    <td><code>. Integrações</code></td>
-    <td><code>APIs de LLMs, Bots no Telegram, Geração de PDF</code></td>
-  </tr>
-</table>
-
----
+<div align="center">
+  <img src="./assets/arsenal.svg" alt="Arsenal e Competências Técnicas" width="100%" />
+</div>
 
 ### `03 // ACTIVE_DEPLOYMENTS`
 
