@@ -50,28 +50,26 @@
 
 ### `02 // ARSENAL_&_PROTOCOLS`
 
-<div align="center">
+```text
+luna@arsenal ---------------------------------------------
+. Role.Target: .......... Backend / Full-Stack Dev Júnior
+. Focus.Current: ........ APIs, Pipelines & Applied AI
+. Environment: .......... Linux, Docker, Git, CI/CD
 
-**CORE & BACKEND**  
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-FFFFFF?style=flat-square&logo=openjdk&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-FFFFFF?style=flat-square&logo=fastapi&logoColor=black)
-![REST APIs](https://img.shields.io/badge/REST_APIs-000000?style=flat-square&logoColor=white)
+- Languages & Backend ------------------------------------
+. Languages.Core: ....... Python, Java, JavaScript, SQL
+. Frameworks.APIs: ...... FastAPI, REST APIs
+. Markup.Config: ........ HTML, CSS, JSON, YAML, Markdown
 
-**DATA & STORAGE**  
-![SQL](https://img.shields.io/badge/SQL-FFFFFF?style=flat-square&logo=databricks&logoColor=black)
-![Oracle](https://img.shields.io/badge/Oracle_DB-000000?style=flat-square&logo=oracle&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FFFFFF?style=flat-square&logo=postgresql&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-000000?style=flat-square&logo=sqlite&logoColor=white)
+- Data & Storage -----------------------------------------
+. Databases.Relational: . Oracle DB, PostgreSQL, SQLite
+. Data.Workflows: ....... ETL Pipelines, Query Tuning
 
-**INFRA & AUTOMATION**  
-![Git](https://img.shields.io/badge/Git-FFFFFF?style=flat-square&logo=git&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-FFFFFF?style=flat-square&logo=docker&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
-
-</div>
+- Infra & Automation -------------------------------------
+. Cloud.CI_CD: .......... GitHub Actions, Cron Workflows
+. Containers.OS: ........ Docker, Linux (Ubuntu)
+. Integrations: ......... LLM APIs, Telegram Bots, PDF Gen
+```
 
 ---
 
@@ -90,6 +88,6 @@
 <div align="center">
 
   <!-- Troque SEU-USUARIO-GITHUB pelo seu usuário exato do GitHub -->
-  <img src="https://github-stats-extended.vercel.app/api?username=mazzali01-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false" alt="GitHub Telemetry" />
+  <img src="https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false" alt="GitHub Telemetry" />
 
 </div>
