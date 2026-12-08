@@ -1,6 +1,4 @@
-
-
-  <div align="center">
+<div align="center">
 
   <img src="assets/banner-hero.jpg" alt="Machine Age Header" width="100%" />
 
@@ -8,16 +6,13 @@
 
   <img src="./assets/header.svg" alt="Luna - Software & Data Engineering" width="100%" />
 
-  <p align="center">
-    <a href="https://linkedin.com/in/luna-mazali"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>
-    &nbsp;&nbsp;
-    <a href="mailto:mazaliluna@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="36" /></a>
-    &nbsp;&nbsp;
-    <a href="#03--active_deployments"><img src="./assets/btn-projetos.svg" alt="Projetos" height="36" /></a>
-  </p>
+  <a href="https://linkedin.com/in/luna-mazali"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:mazaliluna@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="36" /></a>
+  &nbsp;&nbsp;
+  <a href="#03--active_deployments"><img src="./assets/btn-projetos.svg" alt="Projetos" height="36" /></a>
 
 </div>
-
 
 ---
 
