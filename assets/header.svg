@@ -5,13 +5,13 @@
   </style>
 
   
-  <rect x="330" y="8" width="380" height="28" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.5" />
-  <text x="520" y="26" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e4e4e7">● SYSTEM.STATUS: ONLINE // DEV_JUNIOR_TRACK</text>
+  <rect x="315" y="8" width="410" height="28" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1.5" />
+  <text x="520" y="26" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e4e4e7">● SYSTEM.STATUS: ONLINE // BC&amp;T_UFABC // DEV_TRACK</text>
 
   
-  <text x="520" y="76" text-anchor="middle" class="sans" font-size="27" font-weight="700" letter-spacing="1.2" fill="#ffffff">LUNA // SOFTWARE &amp; DATA ENGINEERING</text>
+  <text x="520" y="76" text-anchor="middle" class="sans" font-size="27" font-weight="700" letter-spacing="1.2" fill="#ffffff">LUNA // SOFTWARE, DATA &amp; MACHINE LEARNING</text>
 
   
-  <text x="520" y="109" text-anchor="middle" class="sans" font-size="14.5" fill="#a1a1aa">Construindo sistemas resilientes, APIs e pipelines inteligentes na interseção</text>
-  <text x="520" y="131" text-anchor="middle" class="sans" font-size="14.5" fill="#a1a1aa">entre <tspan fill="#ffffff" font-weight="600">Engenharia de Backend</tspan> e <tspan fill="#ffffff" font-weight="600">Inteligência Artificial</tspan>.</text>
+  <text x="520" y="109" text-anchor="middle" class="sans" font-size="14.5" fill="#a1a1aa">Perfil interdisciplinar unindo <tspan fill="#ffffff" font-weight="600">Ciência da Computação</tspan>, <tspan fill="#ffffff" font-weight="600">Engenharia de Dados</tspan></text>
+  <text x="520" y="131" text-anchor="middle" class="sans" font-size="14.5" fill="#a1a1aa">e <tspan fill="#ffffff" font-weight="600">Machine Learning</tspan> para construir APIs resilientes e sistemas inteligentes.</text>
 </svg>
