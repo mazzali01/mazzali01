@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Sem o atributo height, o GitHub reduz a altura proporcionalmente sem achatar -->
-  <img src="assets/banner-hero.jpg" alt="Machine Age Header" width="75%" />
+  <img src="assets/banner-hero.jpg" alt="Machine Age Header" width="100%" />
 
   <br /><br />
 
