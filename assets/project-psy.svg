@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="508" height="214" viewBox="0 0 508 214">
-  <rect x="1" y="1" width="506" height="212" rx="16" fill="#09090b" stroke="#27272a" stroke-width="1.5" /> 
+  <rect x="1" y="1" width="506" height="212" rx="16" fill="#09090b" stroke="#27272a" stroke-width="1.5" />
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -8,24 +8,24 @@
   <rect x="24" y="22" width="36" height="36" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
   <text x="42" y="45" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#ffffff">∑(t)</text>
 
-  <rect x="382" y="27" width="102" height="24" rx="12" fill="#18181b" stroke="#52525b" stroke-width="1" />
-  <text x="433" y="43" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#fafafa">○ ROADMAP</text>
+  <rect x="352" y="27" width="132" height="24" rx="12" fill="#ffffff" />
+  <text x="418" y="43" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#09090b">● EM CONSTRUÇÃO</text>
 
-  <text x="24" y="88" class="sans" font-size="17" font-weight="700" fill="#fafafa">PsyEngine &amp; Schedule & Pricing </text>
-  <text x="24" y="114" class="sans" font-size="13" fill="#a1a1aa">Otimização matemática de grade clínica para psicólogos de horários e simulador</text>
-  <text x="24" y="134" class="sans" font-size="13" fill="#a1a1aa">financeiro para precificação sustentável e vagas de valor social.</text>
+  <text x="24" y="88" class="sans" font-size="17" font-weight="700" fill="#fafafa">PsyEngine // Schedule &amp; Pricing</text>
+  <text x="24" y="114" class="sans" font-size="13" fill="#a1a1aa">Otimização matemática de grade clínica para psicólogos</text>
+  <text x="24" y="134" class="sans" font-size="13" fill="#a1a1aa">e simulador financeiro de precificação e valor social.</text>
 
   <rect x="24" y="168" width="62" height="24" rx="12" fill="#18181b" stroke="#2e2e32" stroke-width="1" />
   <text x="55" y="184" text-anchor="middle" class="mono" font-size="11" fill="#e4e4e7">Python</text>
 
-  <rect x="94" y="168" width="76" height="24" rx="12" fill="#18181b" stroke="#2e2e32" stroke-width="1" />
-  <text x="132" y="184" text-anchor="middle" class="mono" font-size="11" fill="#e4e4e7">OR-Tools</text>
+  <rect x="94" y="168" width="56" height="24" rx="12" fill="#18181b" stroke="#2e2e32" stroke-width="1" />
+  <text x="122" y="184" text-anchor="middle" class="mono" font-size="11" fill="#e4e4e7">PuLP</text>
 
-  <rect x="178" y="168" width="62" height="24" rx="12" fill="#18181b" stroke="#2e2e32" stroke-width="1" />
-  <text x="209" y="184" text-anchor="middle" class="mono" font-size="11" fill="#e4e4e7">Pandas</text>
+  <rect x="158" y="168" width="68" height="24" rx="12" fill="#18181b" stroke="#2e2e32" stroke-width="1" />
+  <text x="192" y="184" text-anchor="middle" class="mono" font-size="11" fill="#e4e4e7">FastAPI</text>
 
-  <rect x="248" y="168" width="68" height="24" rx="12" fill="#18181b" stroke="#2e2e32" stroke-width="1" />
-  <text x="282" y="184" text-anchor="middle" class="mono" font-size="11" fill="#e4e4e7">FastAPI</text>
+  <rect x="234" y="168" width="64" height="24" rx="12" fill="#18181b" stroke="#2e2e32" stroke-width="1" />
+  <text x="266" y="184" text-anchor="middle" class="mono" font-size="11" fill="#e4e4e7">SQLite</text>
 
   <text x="480" y="185" text-anchor="end" class="sans" font-size="16" fill="#71717a">↗</text>
 </svg>
