@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="414" viewBox="0 0 760 414">
+  <rect width="758" height="412" x="1" y="1" rx="10" fill="#09090b" stroke="#27272a" stroke-width="1.5" />
+  <style>
+    text {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 14px;
+    }
+    .title { fill: #ffffff; font-weight: 700; }
+    .line  { fill: #3f3f46; }
+    .dot   { fill: #71717a; }
+    .key   { fill: #e4e4e7; font-weight: 600; }
+    .val   { fill: #a1a1aa; }
+  </style>
+
+  <text x="32" y="38" xml:space="preserve"><tspan class="title">luna@arsenal</tspan><tspan class="line"> ---------------------------------------------------------------------</tspan></text>
+  <text x="32" y="60" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Objetivo:</tspan><tspan class="line"> ..........................</tspan><tspan class="val"> Desenvolvimento Backend / Full-Stack Júnior</tspan></text>
+  <text x="32" y="82" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Foco.Atual:</tspan><tspan class="line"> .............................</tspan><tspan class="val"> APIs, Pipelines de Dados e IA Aplicada</tspan></text>
+  <text x="32" y="104" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Ambiente:</tspan><tspan class="line"> ............................................</tspan><tspan class="val"> Linux, Docker, Git, CI/CD</tspan></text>
+
+  <text x="32" y="138" xml:space="preserve"><tspan class="title">- Linguagens &amp; Backend</tspan><tspan class="line"> -----------------------------------------------------------</tspan></text>
+  <text x="32" y="160" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Linguagens:</tspan><tspan class="line"> ......................................</tspan><tspan class="val"> Python, Java, JavaScript, SQL</tspan></text>
+  <text x="32" y="182" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Frameworks.APIs:</tspan><tspan class="line"> ............................................</tspan><tspan class="val"> FastAPI, APIs REST</tspan></text>
+  <text x="32" y="204" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Marcação.Config:</tspan><tspan class="line"> ...............................</tspan><tspan class="val"> HTML, CSS, JSON, YAML, Markdown</tspan></text>
+
+  <text x="32" y="238" xml:space="preserve"><tspan class="title">- Dados &amp; Armazenamento</tspan><tspan class="line"> ----------------------------------------------------------</tspan></text>
+  <text x="32" y="260" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Bancos.Relacionais:</tspan><tspan class="line"> ..............................</tspan><tspan class="val"> Oracle DB, PostgreSQL, SQLite</tspan></text>
+  <text x="32" y="282" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Fluxos.Dados:</tspan><tspan class="line"> ...........................</tspan><tspan class="val"> Pipelines ETL, Otimização de Consultas</tspan></text>
+
+  <text x="32" y="316" xml:space="preserve"><tspan class="title">- Infra &amp; Automação</tspan><tspan class="line"> --------------------------------------------------------------</tspan></text>
+  <text x="32" y="338" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Nuvem.CI_CD:</tspan><tspan class="line"> ..........................</tspan><tspan class="val"> GitHub Actions, Rotinas Agendadas (Cron)</tspan></text>
+  <text x="32" y="360" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Contêineres.SO:</tspan><tspan class="line"> .........................................</tspan><tspan class="val"> Docker, Linux (Ubuntu)</tspan></text>
+  <text x="32" y="382" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Integrações:</tspan><tspan class="line"> ....................</tspan><tspan class="val"> APIs de LLMs, Bots no Telegram, Geração de PDF</tspan></text>
+</svg>
