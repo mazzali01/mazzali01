@@ -30,20 +30,13 @@
 
 ### `01 // IDENTITY_LOG`
 
-<table>
-  <tr>
-    <td width="190" align="center">
-      <img src="./assets/hand.jpg" alt="Minimalist Schematic" width="165" />
-    </td>
-    <td>
-      <ul>
-        <li><strong>Foco atual:</strong> Transição para <strong>Desenvolvimento Backend / Full-Stack Júnior</strong>.</li>
-        <li><strong>Experiência em produção:</strong> Estágio em <strong>Dados e IA no Itaú</strong>, atuando com automação, SQL e fluxos de dados em escala, somado à experiência prévia em <strong>desenvolvimento backend</strong> (APIs e integrações).</li>
-        <li><strong>Em construção:</strong> Automação de garimpo, triagem semântica e adaptação de currículos via LLMs e GitHub Actions.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<img src="./assets/identity.svg" alt="Identity ASCII" align="right" width="265" />
+
+- **Foco atual:** Transição para **Desenvolvimento Backend / Full-Stack Júnior**.
+- **Experiência em produção:** Estágio em **Dados e IA no Itaú**, atuando com automação, SQL e fluxos de dados em escala, somado à experiência prévia em **desenvolvimento backend** (APIs e integrações).
+- **Em construção:** Automação de garimpo, triagem semântica e adaptação de currículos via LLMs e GitHub Actions.
+
+<br clear="both" />
 
 ---
 
@@ -68,6 +61,6 @@
 <div align="center">
 
   <!-- Troque SEU-USUARIO-GITHUB pelo seu usuário exato do GitHub -->
-  <img src="[https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false](https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false)" alt="GitHub Telemetry" />
+  <img src="https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false" alt="GitHub Telemetry" />
 
 </div>
