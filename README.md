@@ -30,13 +30,9 @@
 
 ### `01 // IDENTITY_LOG`
 
-<img src="./assets/identity.svg" alt="Identity ASCII" align="right" width="265" />
-
-- **Foco atual:** Transição para **Desenvolvimento Backend / Full-Stack Júnior**.
-- **Experiência em produção:** Estágio em **Dados e IA no Itaú**, atuando com automação, SQL e fluxos de dados em escala, somado à experiência prévia em **desenvolvimento backend** (APIs e integrações).
-- **Em construção:** Automação de garimpo, triagem semântica e adaptação de currículos via LLMs e GitHub Actions.
-
-<br clear="both" />
+<div align="center">
+  <img src="./assets/identity.svg" alt="Identity Log" width="100%" />
+</div>
 
 ---
 
