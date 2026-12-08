@@ -4,11 +4,11 @@
 
   <br /><br />
 
-  <img src="./assets/header.svg" alt="Luna - Software & Data Engineering" width="100%" />
+  <img src="./assets/header.svg" alt="Luna - Software, Data & Machine Learning" width="100%" />
 
-  <a href="https://linkedin.com/in/luna-mazali"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>
+  <a href="https://linkedin.com/in/luna-mazali" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36" /></a>
   &nbsp;&nbsp;
-  <a href="mailto:mazaliluna@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="36" /></a>
+  <a href="mailto:mazaliluna@gmail.com" target="_blank" rel="noopener noreferrer"><img src="./assets/btn-email.svg" alt="Email" height="36" /></a>
   &nbsp;&nbsp;
   <a href="#03--active_deployments"><img src="./assets/btn-projetos.svg" alt="Projetos" height="36" /></a>
 
@@ -30,20 +30,14 @@
   <img src="./assets/arsenal.svg" alt="Arsenal e Competências Técnicas" width="100%" />
 </div>
 
+---
+
 ### `03 // ACTIVE_DEPLOYMENTS`
 
 <p align="center">
-  <a href="#link-do-repo-radar">
-    <img src="./assets/project-radar.svg" alt="Job Radar & Resume AI" width="32%" />
-  </a>
-  &nbsp;
-  <a href="#link-do-repo-api">
-    <img src="./assets/project-api.svg" alt="Backend Service & API" width="32%" />
-  </a>
-  &nbsp;
-  <a href="#link-do-repo-web">
-    <img src="./assets/project-web.svg" alt="Aplicação Web & Banco" width="32%" />
-  </a>
+  <a href="https://github.com/mazzali01" target="_blank" rel="noopener noreferrer"><img src="./assets/project-beetles.svg" alt="Coleoptera Vision & Taxonomy DB" width="48.5%" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/mazzali01" target="_blank" rel="noopener noreferrer"><img src="./assets/project-psy.svg" alt="PsySchedule & Pricing Engine" width="48.5%" /></a>
 </p>
 
 ---
