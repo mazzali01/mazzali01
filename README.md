@@ -1,6 +1,5 @@
 <div align="center">
 
-  <!-- Sem o atributo height, o GitHub reduz a altura proporcionalmente sem achatar -->
   <img src="assets/banner-hero.jpg" alt="Machine Age Header" width="100%" />
 
   <br /><br />
@@ -50,26 +49,64 @@
 
 ### `02 // ARSENAL_&_PROTOCOLS`
 
-```text
-luna@arsenal ---------------------------------------------
-. Role.Target: .......... Backend / Full-Stack Dev Júnior
-. Focus.Current: ........ APIs, Pipelines & Applied AI
-. Environment: .......... Linux, Docker, Git, CI/CD
-
-- Languages & Backend ------------------------------------
-. Languages.Core: ....... Python, Java, JavaScript, SQL
-. Frameworks.APIs: ...... FastAPI, REST APIs
-. Markup.Config: ........ HTML, CSS, JSON, YAML, Markdown
-
-- Data & Storage -----------------------------------------
-. Databases.Relational: . Oracle DB, PostgreSQL, SQLite
-. Data.Workflows: ....... ETL Pipelines, Query Tuning
-
-- Infra & Automation -------------------------------------
-. Cloud.CI_CD: .......... GitHub Actions, Cron Workflows
-. Containers.OS: ........ Docker, Linux (Ubuntu)
-. Integrations: ......... LLM APIs, Telegram Bots, PDF Gen
-```
+<table>
+  <tr>
+    <th align="left" colspan="2"><code>luna@arsenal ~ $ cat competencias.cfg</code></th>
+  </tr>
+  <tr>
+    <td><code>. Objetivo</code></td>
+    <td><code>Desenvolvimento Backend / Full-Stack Júnior</code></td>
+  </tr>
+  <tr>
+    <td><code>. Foco.Atual</code></td>
+    <td><code>APIs, Pipelines de Dados e IA Aplicada</code></td>
+  </tr>
+  <tr>
+    <td><code>. Ambiente</code></td>
+    <td><code>Linux, Docker, Git, CI/CD</code></td>
+  </tr>
+  <tr>
+    <th align="left" colspan="2"><code>- Linguagens &amp; Backend</code></th>
+  </tr>
+  <tr>
+    <td><code>. Linguagens</code></td>
+    <td><code>Python, Java, JavaScript, SQL</code></td>
+  </tr>
+  <tr>
+    <td><code>. Frameworks.APIs</code></td>
+    <td><code>FastAPI, APIs REST</code></td>
+  </tr>
+  <tr>
+    <td><code>. Marcação.Config</code></td>
+    <td><code>HTML, CSS, JSON, YAML, Markdown</code></td>
+  </tr>
+  <tr>
+    <th align="left" colspan="2"><code>- Dados &amp; Armazenamento</code></th>
+  </tr>
+  <tr>
+    <td><code>. Bancos.Relacionais</code></td>
+    <td><code>Oracle DB, PostgreSQL, SQLite</code></td>
+  </tr>
+  <tr>
+    <td><code>. Fluxos.Dados</code></td>
+    <td><code>Pipelines ETL, Otimização de Consultas</code></td>
+  </tr>
+  <tr>
+    <th align="left" colspan="2"><code>- Infra &amp; Automação</code></th>
+  </tr>
+  <tr>
+    <td><code>. Nuvem.CI_CD</code></td>
+    <td><code>GitHub Actions, Rotinas Agendadas (Cron)</code></td>
+  </tr>
+  <tr>
+    <td><code>. Contêineres.SO</code></td>
+    <td><code>Docker, Linux (Ubuntu)</code></td>
+  </tr>
+  <tr>
+    <td><code>. Integrações</code></td>
+    <td><code>APIs de LLMs, Bots no Telegram, Geração de PDF</code></td>
+  </tr>
+</table>
 
 ---
 
@@ -88,6 +125,6 @@ luna@arsenal ---------------------------------------------
 <div align="center">
 
   <!-- Troque SEU-USUARIO-GITHUB pelo seu usuário exato do GitHub -->
-  <img src="https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false" alt="GitHub Telemetry" />
+  <img src="[https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false](https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false)" alt="GitHub Telemetry" />
 
 </div>
