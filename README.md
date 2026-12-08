@@ -90,6 +90,6 @@
 <div align="center">
 
   <!-- Troque SEU-USUARIO-GITHUB pelo seu usuário exato do GitHub -->
-  <img src="https://github-stats-extended.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false" alt="GitHub Telemetry" />
+  <img src="https://github-stats-extended.vercel.app/api?username=mazzali01-GITHUB&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333&hide_border=false" alt="GitHub Telemetry" />
 
 </div>
